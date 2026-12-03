@@ -1,9 +1,9 @@
-# Adithri-Privacy-Policy
-PRIVACY POLICY
+![alt text](https://github.com/SLATechnologies/Adithri-Privacy-Policy/blob/main/Adithri_Logo_1254x1254.jpeg?raw=true)
+# Adithri Dental & Maxillofacial Surgery Centre -  Android Application Privacy Policy
 
-Adithri Dental & Maxillofacial Surgery Centre
 
 Effective Date: 3 December 2026
+
 Last Updated: 3 December 2026
 
 1. Introduction
